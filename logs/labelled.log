@@ -1,0 +1,18 @@
+graphs 64, violations: bound 0, clique 0, least number 0
+  n=4 centres=4 graphs with equality 1, of these with centres not a clique 0
+controls behave as expected
+graphs 1024, violations: bound 0, clique 0, least number 0
+  n=5 centres=4 graphs with equality 30, of these with centres not a clique 0
+  n=5 centres=5 graphs with equality 1, of these with centres not a clique 0
+controls behave as expected
+graphs 32768, violations: bound 0, clique 0, least number 0
+  n=6 centres=4 graphs with equality 1305, of these with centres not a clique 45
+  n=6 centres=5 graphs with equality 60, of these with centres not a clique 0
+  n=6 centres=6 graphs with equality 1, of these with centres not a clique 0
+controls behave as expected
+graphs 2097152, violations: bound 0, clique 0, least number 0
+  n=7 centres=4 graphs with equality 65240, of these with centres not a clique 3500
+  n=7 centres=5 graphs with equality 4200, of these with centres not a clique 0
+  n=7 centres=6 graphs with equality 105, of these with centres not a clique 0
+  n=7 centres=7 graphs with equality 1, of these with centres not a clique 0
+controls behave as expected

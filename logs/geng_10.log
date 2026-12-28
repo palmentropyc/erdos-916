@@ -1,0 +1,11 @@
+nauty-geng -q 10 | ./centres stdin
+graphs 12005168, violations: bound 0, clique 0, least number 0
+  n=10 centres=4 graphs with equality 7023, of these with centres not a clique 666
+  n=10 centres=5 graphs with equality 1299, of these with centres not a clique 0
+  n=10 centres=6 graphs with equality 194, of these with centres not a clique 0
+  n=10 centres=7 graphs with equality 29, of these with centres not a clique 0
+  n=10 centres=8 graphs with equality 5, of these with centres not a clique 0
+  n=10 centres=9 graphs with equality 1, of these with centres not a clique 0
+  n=10 centres=10 graphs with equality 1, of these with centres not a clique 0
+controls behave as expected
+exit 0

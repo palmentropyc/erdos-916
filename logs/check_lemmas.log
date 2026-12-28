@@ -1,0 +1,14 @@
+      60  graphs, n = 6
+    2130  vertices of degree 3 that are not centres
+   19050  paths
+     218  control: the argument of Lemma 6(b) fails for one vertex
+     400  graphs, n = 7
+    1014  sets K with at least two vertices
+     700  graphs, n = 8
+     500  graphs, n = 9
+     200  graphs, n = 10
+    1893  4-regular graphs read
+     150  glued graphs
+      90  control: small marked fragments exist
+      60  graphs without small marked fragments
+OK
